@@ -1,3 +1,3 @@
 # Chistotem
 
-Chistotem - Short Thematic Results / Чистотем - Краткие Тематические Выводы
+Chistotem - Short Thematic News / Чистотем - Краткие Тематические Новости
